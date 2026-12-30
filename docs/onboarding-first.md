@@ -136,6 +136,7 @@ If you have any questions, look at previous pull requests for examples.
 | 0.7748            | 1         |
 | 0.7739            | 1         |
 | 0.7723            | 3         |
+| 0.7701            | 1         |
 | 0.7699            | 1         |
 | 0.7695            | 1         |
 | 0.7690            | 1         |
@@ -152,7 +153,7 @@ If you have any questions, look at previous pull requests for examples.
 | 0.7886            | 1         |
 | 0.7885            | 2         |
 | 0.7880            | 1         |
-| 0.7877            | 1         |
+| 0.7877            | 2         |
 | 0.7870            | 1         |
 | 0.7868            | 1         |
 | 0.7865            | 2         |
@@ -193,3 +194,4 @@ If you have any questions, look at previous pull requests for examples.
 + Results reproduced by [@nahid2003131](https://github.com/nahid2003131) on 2026-12-17 (commit [`13f3bca`](https://github.com/castorini/rank_llm/commit/13f3bcae16a91ab630b8f7a08f4da674812a53fd))
 + Results reproduced by [@karanverma](https://github.com/karanverma) on 2026-12-17 (commit [`13f3bca`](https://github.com/castorini/rank_llm/commit/13f3bcae16a91ab630b8f7a08f4da674812a53fd))
 + Results reproduced by [@MuhammadBilalKhan267](https://github.com/MuhammadBilalKhan267) on 2026-12-17 (commit [`4c72d2a`](https://github.com/castorini/rank_llm/commit/4c72d2a6d9eb4cb989a0249e776a84e8dffdb62d))
++ Results reproduced by [@sjyoo88](https://github.com/sjyoo88) on 2026-12-30 (commit [`7ea55f4`](https://github.com/castorini/rank_llm/commit/7ea55f479c1d650fa8103bb5635e083d05e4e9f9))
